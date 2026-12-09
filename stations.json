@@ -1,0 +1,63 @@
+{
+  "plugin": "DeadAirwaves.esp",
+  "author": "evodube",
+  "description": "Dead Airwaves: two radio stations, Afterglow Radio (synthwave) and Dead Air Alternative (alternative rock).",
+  "loudness_target_lufs": -16.0,
+  "stations": [
+    {
+      "id": "Afterglow",
+      "name": "Afterglow Radio",
+      "frequency": 83.37,
+      "attenuation_db": 8.0,
+      "playlist_rounds": 3,
+      "seed": 8337,
+      "albums": ["Electric Fallout\\songs", "Synthwave Burnout\\songs"],
+      "songs": [
+        {"title": "Almost Alive", "file": "Almost Alive.wav"},
+        {"title": "Electric Maze", "file": "Electric Maze.wav"},
+        {"title": "Electric Nightglow", "file": "Electric Nightglow.wav"},
+        {"title": "Finally Alive", "file": "Finally Alive.wav"},
+        {"title": "Neon Nights", "file": "Neon Nights.wav"},
+        {"title": "Radioactive Sands", "file": "Radioactive Sands.wav"},
+        {"title": "Rights", "file": "Rights.wav"},
+        {"title": "Terminal Divide", "file": "Terminal Divide.wav"},
+        {"title": "Chasing Freedom", "file": "Chasing Freedom.wav"},
+        {"title": "Falling Sky", "file": "Falling Sky.wav"},
+        {"title": "Funky Groove", "file": "Funky Groove.wav"},
+        {"title": "Like A Ghost", "file": "Like A Ghost.wav"},
+        {"title": "One More Step", "file": "One More Step.wav"},
+        {"title": "Overdrive", "file": "Overdrive.wav"},
+        {"title": "Shadow Network", "file": "Shadow Network.wav"},
+        {"title": "The Final Tale", "file": "The Final Tale.wav"}
+      ]
+    },
+    {
+      "id": "DeadAir",
+      "name": "Dead Air Alternative",
+      "frequency": 85.71,
+      "attenuation_db": 8.0,
+      "playlist_rounds": 3,
+      "seed": 8571,
+      "albums": ["In The Making\\mp3", "Sevenfold\\songs"],
+      "songs": [
+        {"title": "Come Back", "file": "Come Back.mp3"},
+        {"title": "Get Me Out of My Head", "file": "Get Me Out of My Head.mp3"},
+        {"title": "If Morning Finds Me", "file": "If Morning Finds Me.mp3"},
+        {"title": "One More Hour", "file": "One More Hour.mp3"},
+        {"title": "Only in My Head", "file": "Only in My Head.mp3"},
+        {"title": "Something Left of You", "file": "Something Left of You.mp3"},
+        {"title": "Stay Until Morning", "file": "Stay Until Morning.mp3"},
+        {"title": "You Don't Get Me", "file": "You Don't Get Me.mp3"},
+        {"title": "Last Light", "file": "Last Light.wav"},
+        {"title": "Let You Go", "file": "Let You Go.wav"},
+        {"title": "Maybe", "file": "Maybe.wav"},
+        {"title": "Move, Move", "file": "Move, Move.wav"},
+        {"title": "Needle In The Haystack", "file": "Needle In The Haystack.wav"},
+        {"title": "Sidepiece", "file": "Sidepiece.wav"},
+        {"title": "Somewhere Beyond", "file": "Somewhere Beyond.wav"},
+        {"title": "Till We Meet Again", "file": "Till We Meet Again.wav"},
+        {"title": "Turn It Up", "file": "Turn It Up.wav"}
+      ]
+    }
+  ]
+}

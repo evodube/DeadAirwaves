@@ -1,0 +1,3 @@
+dist/Data/Sound/
+__pycache__/
+*.pyc
